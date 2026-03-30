@@ -1,0 +1,14 @@
+# Comando para iniciar um projeto novo
+rasa init
+
+# Comando para instalar o streamlit
+pip install streamlit requests 
+
+# Comando iniciar servidor actions
+rasa run actions
+
+# Comando para que o Rasa passe a aceitar conexões externas
+rasa run --enable-api --cors "*"
+
+# Comando rodar streamlit
+streamlit run app.py

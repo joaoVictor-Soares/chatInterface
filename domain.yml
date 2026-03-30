@@ -1,0 +1,43 @@
+version: "3.1"
+
+intents:
+  - saudacao
+  - despedida
+  - pergunta_horario
+  - pergunta_localizacao
+  - status_pedido
+  - bot_challenge
+
+entities:
+  - numero_pedido
+
+slots:
+  numero_pedido:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: numero_pedido
+
+responses:
+  utter_saudacao:
+  - text: "Olá, Bem vindo ao suporte. Como posso ajudar?"
+  - text: "Oi! Em que posso ser útil hoje?"
+
+  utter_despedida:
+  - text: "Até logo! Foi um prazer atendê-lo"
+
+  utter_horario:
+  - text: "Funcionamos de Segunda a Sexta, das 8h as 18h."
+
+  utter_localizacao:
+  - text: "Estamos na Rua das Flores, 123 - Centro."
+
+  utter_status_pedido:
+  - text: "Para verificar seu pedido {numero_pedido}, acesse nosso portal."
+
+  utter_iamabot:
+  - text: "Eu sou um bot gerado em Rasa."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

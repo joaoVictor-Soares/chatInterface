@@ -1,0 +1,15 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+2NhYAPkUcrw==": "utter_saudacao",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+WgDGlJSWpRfFw1XjMiQUAL4M4FQ==": "action_listen",
+    "eJydjkEKgDAMBL+SB/iCfkUkhBq0oGlJUy+lf7egeC1424Fh2Lm2CWpSvpC8hSgO6jNQ6GQHLxwhG0t3S2btTpCO5iBTWclTbINMMWPFz/7dGdxJrFsRI9yjkoaeW24pE1aL": "utter_horario",
+    "eJydjksKgDAMBa/SA3iCXkWkhBo0oGlJUzeld7fgZ2tx9waG4Y2lDqZEwcOBVwpsTbmGY9jRmhs2Sorc3JxQmkPcUK1JkGfwEOpHJquiuNf+3fm4E1GWzApuDQJCnbceuSM3nY7/dRw=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhuCSxpLQ4viA1JTMlv7Y2FgDVcR7m": "utter_status_pedido",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhuCSxpLQ4viA1JTMlv5aAWaUlJalF8ahaCJkYCwDRxT66": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhILUovTSvJDE+Jz85MSezKjE5Mb+2NhYAt2chtQ==": "utter_localizacao",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhILUovTSvJDE+Jz85MSezKjE5Mb+WgJGlJSWpRSgaiDQ2FgDdb0Ni": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+WgDGlJSWpRfFw1WSbQ8A5KanFBakpmSmJtbWxANNdU3U=": "utter_despedida",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+WgDGlJSWpRfFw1WSbQ8A5KanFBakpmSmJxLkHoRyfSbEADAZvnw==": "action_listen"
+  }
+}

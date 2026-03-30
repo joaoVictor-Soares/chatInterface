@@ -1,0 +1,49 @@
+version: "3.1"
+
+nlu:
+- intent: saudacao
+  examples: |
+    - oi
+    - olá
+    - bom dia
+    - boa tarde
+    - boa noite
+    - hey
+
+- intent: despedida
+  examples: |
+    - tchau
+    - até logo
+    - obrigado, até mais
+    - encerrar atendimento
+
+- intent: pergunta_horario
+  examples: |
+    - qual o horario de funcionamento?
+    - que horas vocês abrem?
+    - até que horas funcionam?
+    - horário de atendimento
+    - quando vocês fecham
+
+- intent: pergunta_localizacao
+  examples: |
+    - onde vocês ficam?
+    - qual o endereço?
+    - me passa a localização
+    - como chegar até vocês?
+    - endereço da loja
+
+- intent: status_pedido
+  examples: |
+    - quero saber sobre o pedido [12345](numero_pedido)
+    - status do pedido [98765](numero_pedido)
+    - cadê o meu pedido [11111](numero_pedido)?
+    - rastrear pedido [55555](numero_pedido)
+    - pedido [33333](numero_pedido) foi enviado?
+
+- intent: bot_challenge
+  examples: |
+    - você é um robô?
+    - você é humano?
+    - estou falando com um bot?
+    - quem é você?
